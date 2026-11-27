@@ -1,151 +1,240 @@
 <!DOCTYPE html>
-<html lang="es">
-
+<html lang="en">
 <head>
 	<meta charset="UTF-8">
-	<meta name="viewport" content="width=device-width, initial-scale=1.0">
-	<meta name="description" content="Know Indiana Lozano, a young woman in a constant learning process.">
-	<meta name="keywords" content="portfolio, mujer, HTML, CSS, GitHub, full stack, JavaScript, trabajo">
-	<link rel="shortcut icon" href="assets/img/logoindianalozanoportfolio.png">
-	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" />
-
-	<!-- bootstrap -->
-	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" />
-	<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/css/bootstrap.min.css" rel="stylesheet"
-		integrity="sha384-1BmE4kWBq78iYhFldvKuhfTAU6auU8tT94WrHftjDbrCEXSU1oBoqyl2QvZ6jIW3" crossorigin="anonymous">
-
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Indiana Lozano | Software Engineer – Backend &amp; Security</title>
+	<meta name="description" content="Indiana Lozano is a software engineer from Argentina with 5+ years building payment platforms and security products: Java, Kotlin, Spring Boot, TypeScript, Node.js, IAM and API security.">
+	<meta name="author" content="Indiana Lozano">
+	<meta name="theme-color" content="#d6246e">
+	<meta property="og:title" content="Indiana Lozano | Software Engineer – Backend &amp; Security">
+	<meta property="og:description" content="Payments, IAM and API security. Java, Kotlin, TypeScript, Node.js.">
+	<meta property="og:type" content="website">
+	<meta property="og:url" content="https://indianalozano.github.io/PortfolioWebIndianaLozano/">
+	<meta property="og:image" content="https://indianalozano.github.io/PortfolioWebIndianaLozano/assets/img/logoindianalozanoportfolio.png">
+	<link rel="icon" href="assets/img/logoindianalozanoportfolio.png">
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
 	<link rel="stylesheet" href="css/main.css">
-
-	<title> Indiana Lozano - Portfolio </title>
 </head>
-
 <body>
+	<a class="skip" href="#main">Skip to content</a>
 
-	<div class="div-body-grid-content-2-columns">
-		<div class="wrapper">
+	<header class="site-header">
+		<nav class="nav" aria-label="Main">
+			<a class="brand" href="#top" aria-label="Indiana Lozano, home"><span class="brand-mark">{IL}</span> Indiana Lozano</a>
+			<button class="nav-toggle" aria-expanded="false" aria-controls="menu" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+			<ul id="menu" class="menu">
+				<li><a href="#about">About</a></li>
+				<li><a href="#expertise">Expertise</a></li>
+				<li><a href="#experience">Experience</a></li>
+				<li><a href="#projects">Projects</a></li>
+				<li><a href="#learning">Learning</a></li>
+				<li><a href="#credentials">Credentials</a></li>
+				<li><a class="btn btn-small" href="#contact">Contact</a></li>
+			</ul>
+		</nav>
+	</header>
 
-			<header>
-
-				<div class="navbar-conB">
-
-					<nav class="navbar navbar-expand-lg navbar-light bg-pink d-flex justify-content-around">
-
-						<a class="nav-item text-decoration-none" href="#"><img class="logo img-fluid"
-								src="./assets/img/logoindianalozanoportfolio.png" alt="Indiana Lozano's Portfolio Web">
-						</a>
-
-						<button class="navbar-toggler" type="button" data-bs-toggle="collapse"
-							data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent"
-							aria-expanded="false" aria-label="Toggle navigation">
-							<span class="navbar-toggler-icon"></span>
-						</button>
-
-						<div class="collapse navbar-collapse" id="navbarSupportedContent">
-							<ul class="navbar-nav me-auto mb-2 mb-lg-0">
-								<li class="nav-item d-flex justify-content-center">
-									<a class="nav-link" aria-current="page" href="pages/projects.html"> Projects </a>
-								</li>
-								<li class="nav-item d-flex justify-content-center">
-									<a class="nav-link" href="pages/achievements.html"> Achievements and certifications
-									</a>
-								</li>
-								<li class="nav-item d-flex justify-content-center">
-									<a class="nav-link" href="pages/workExperience.html"> Work experience </a>
-								</li>
-								<li class="nav-item d-flex justify-content-center">
-									<a class="nav-link" href="pages/contact.html"> Contact </a>
-								</li>
-							</ul>
-						</div>
-					</nav>
-				</div>
-
-			</header>
-
-			<main class="main">
-				<div class="info-content">
-					<h1 class="animate__animated animate__fadeInDown">Indiana Lozano's Portfolio Web</h1>
-				</div>
+	<main id="main">
+		<section class="hero" id="top">
+			<div class="wrap hero-grid">
 				<div>
-					<img class="img-woman" src="assets/img/programmer_woman.png" alt="Woman who codes">
+					<p class="eyebrow">Software Engineer · Backend &amp; Security</p>
+					<h1>Hi, I'm <span class="accent">Indiana Lozano</span>.</h1>
+					<p class="lead">I build payment platforms and security products: secure APIs, identity and access management, and backend systems that hold up in production. 5+ years in fintech, always learning something new.</p>
+					<div class="cta">
+						<a class="btn" href="#contact">Let's talk</a>
+						<a class="btn btn-ghost" href="#projects">See my work</a>
+					</div>
+					<ul class="social" aria-label="Profiles">
+						<li><a href="https://github.com/IndianaLozano" rel="noopener">GitHub</a></li>
+						<li><a href="https://www.linkedin.com/in/indianalozano/" rel="noopener">LinkedIn</a></li>
+					</ul>
 				</div>
-			</main>
+				<aside class="code-card" aria-label="Snapshot">
+					<div class="code-bar"><i></i><i></i><i></i><span>indiana.java</span></div>
+<pre><code><span class="c">// quick snapshot</span>
+<span class="k">record</span> <span class="t">Engineer</span>(
+  <span class="t">String</span> name,
+  <span class="t">List&lt;String&gt;</span> languages,
+  <span class="t">List&lt;String&gt;</span> focus
+) {}
 
-		</div>
-
-		<div class="about">
-
-			<div class="image-indi-div">
-				<img class="image-indi img-fluid" src="assets/img/lady-programming.png" alt="Woman who codes">
+<span class="k">var</span> me = <span class="k">new</span> <span class="t">Engineer</span>(
+  <span class="s">"Indiana Lozano"</span>,
+  <span class="t">List</span>.of(<span class="s">"Java"</span>, <span class="s">"Kotlin"</span>,
+    <span class="s">"TypeScript"</span>, <span class="s">"Python"</span>),
+  <span class="t">List</span>.of(<span class="s">"payments"</span>, <span class="s">"IAM"</span>,
+    <span class="s">"API security"</span>)
+);</code></pre>
+				</aside>
 			</div>
+			<div class="wrap">
+				<dl class="stats">
+					<div><dt>5+</dt><dd>years in fintech &amp; security</dd></div>
+					<div><dt>2M+</dt><dd>users in a data migration I led</dd></div>
+					<div><dt>3</dt><dd>countries rolled out (CL, PE, CO)</dd></div>
+					<div><dt>C1</dt><dd>English, advanced</dd></div>
+				</dl>
+			</div>
+		</section>
 
-			<div class="about-info">
+		<section id="about" class="section">
+			<div class="wrap narrow">
 				<h2>About me</h2>
-				<div class="divider"></div>
-				<p>I started studying Information Systems Engineering at the UTN FRSF in 2015. Currently, I continue
-					with that and recently I started taking my first steps in this environment because I consider that I
-					need to start learning more about programming to be able to give the best of me in an IT position.
-				</p>
-				<p>In 2019 I was awarded with a scholarship to take the Cisco Certified Network Associate (CCNA 1)
-					Routing &
-					Switching: Introduction to Networks Course.</p>
-
-				<section>
-					<h3> I also have some experience using... </h3>
-					<ul>
-						<li> HTML </li>
-						<li> CSS </li>
-						<li> C / C++ </li>
-						<li> Object oriented programming in Smalltalk and Java </li>
-						<li> Logic programming in Prolog </li>
-						<li> Functional programming in Scheme </li>
-						<li> SQL database management </li>
-						<li> UML modeling </li>
-					</ul>
-				</section>
-
-				<section>
-					<h3> Some programs that I have used so far are: </h3>
-					<ul>
-						<li> Office 365 </li>
-						<li> Google Docs </li>
-						<li> Visual Studio Code </li>
-						<li> Eclipse IDE for Java Developers – 2020-03 </li>
-						<li> IntelliJ IDEA 2020.2.2 </li>
-						<li> Pharo 8.0.0 </li>
-						<li> draw.io </li>
-						<li> GitHub </li>
-						<li> Slack </li>
-					</ul>
-				</section>
-
-				<p>
-					I consider myself a proactive person, very empathetic, with a good predisposition, adaptable to
-					different environments, and reliable. I like to work in decisive teams. I am passionate about what I
-					study and want to learn much more. From now on, I greatly appreciate the predisposition of those who
-					visit my Web Page.
-				</p>
+				<p>I'm a software engineer from Argentina. I started Information Systems Engineering at UTN FRSF in 2015, worked as a teaching assistant, and have spent the last 5+ years building real systems: a digital wallet rolled out across three countries, a real-time fraud-detection engine, an identity and access management platform, and a payment-initiation platform for a bank.</p>
+				<p>I care about the parts that make software trustworthy: clear API contracts, threat modeling, idempotent and observable systems, and tests. I like to lead technical definitions, review code with impact analysis, and mentor teammates, and I'm curious about the customer-facing side of engineering too.</p>
+				<p>Right now I'm going deeper into security and cloud-native fundamentals (Docker, Kubernetes, TLS and workload identity) and building in public in my <a href="https://github.com/IndianaLozano/engineering-journey" rel="noopener">engineering-journey</a> repo. I use AI tools such as Cursor, Claude and MCP daily, but I make sure I understand every step of what I ship.</p>
 			</div>
+		</section>
 
-		</div>
+		<section id="expertise" class="section alt">
+			<div class="wrap">
+				<h2>Expertise</h2>
+				<p class="sub">What I work with day to day, and what I'm actively building up.</p>
+				<div class="grid cards">
+					<article class="card">
+						<h3>Languages &amp; frameworks</h3>
+						<ul class="chips"><li>Java</li><li>Kotlin</li><li>TypeScript</li><li>JavaScript</li><li>Python</li><li>Spring Boot</li><li>Spring WebFlux</li><li>Node.js</li><li>NestJS</li><li>React</li></ul>
+					</article>
+					<article class="card">
+						<h3>Security &amp; identity</h3>
+						<ul class="chips"><li>IAM</li><li>Authentication &amp; RBAC</li><li>OWASP Top 10</li><li>API security</li><li>Threat modeling (STRIDE, DREAD)</li><li>HMAC request signing</li><li>IDOR / BOLA remediation</li></ul>
+					</article>
+					<article class="card">
+						<h3>Architecture &amp; data</h3>
+						<ul class="chips"><li>REST &amp; OpenAPI</li><li>Microservices</li><li>Event-driven (Kafka, RabbitMQ)</li><li>Hexagonal architecture</li><li>PostgreSQL</li><li>MongoDB</li><li>Redis</li><li>Liquibase</li></ul>
+					</article>
+					<article class="card">
+						<h3>Delivery &amp; observability</h3>
+						<ul class="chips"><li>GitHub Actions</li><li>GitLab CI/CD</li><li>New Relic</li><li>Kong</li><li>Playwright</li><li>TDD</li><li>Docker</li><li>AWS (SQS, SNS, S3)</li></ul>
+					</article>
+					<article class="card">
+						<h3>AI-assisted engineering</h3>
+						<ul class="chips"><li>Spec-Driven Development</li><li>Cursor</li><li>Claude</li><li>MCP (Jira, Confluence, Figma, GitHub)</li><li>PRD / RFC workflows</li></ul>
+					</article>
+					<article class="card">
+						<h3>Ways of working</h3>
+						<ul class="chips"><li>Technical leadership</li><li>Code review</li><li>Mentoring &amp; onboarding</li><li>Runbooks &amp; docs</li><li>Scrum</li></ul>
+					</article>
+				</div>
+				<p class="note"><strong>Currently learning:</strong> Kubernetes, TLS / PKI, mTLS and workload identity.</p>
+			</div>
+		</section>
 
-	</div>
+		<section id="experience" class="section">
+			<div class="wrap narrow">
+				<h2>Experience</h2>
+				<ol class="timeline">
+					<li>
+						<p class="when">09/2025 – recent · Remote</p>
+						<h3>Senior Software Engineer <span>itti (ueno bank)</span></h3>
+						<ul>
+							<li>Remediated top threat-modeling (DREAD) findings in a payment-initiation platform: IDOR / broken object-level authorization, input sanitization and non-enumerable IDs.</li>
+							<li>Led HMAC request signing across inter-company APIs.</li>
+							<li>Designed REST / OpenAPI contracts for sync and async payments and authored the unified payment-contract RFC.</li>
+							<li>Built New Relic dashboards and alerts for checkout latency and provider errors.</li>
+							<li>Introduced Spec-Driven Development with AI agents and trained the team.</li>
+						</ul>
+					</li>
+					<li>
+						<p class="when">08/2024 – 09/2025 · Remote</p>
+						<h3>Full Stack Developer <span>Argeniss (client: Trustle Security)</span></h3>
+						<ul>
+							<li>Built an IAM platform with React, TypeScript and Node.js: authentication, RBAC and real-time access dashboards for security administrators.</li>
+							<li>Kept releases stable with unit, integration and end-to-end tests (Playwright); active code reviewer.</li>
+						</ul>
+					</li>
+					<li>
+						<p class="when">08/2021 – 08/2024 · Argentina</p>
+						<h3>Software Developer <span>redbee Studios (clients: Prisma, Falabella Fpay)</span></h3>
+						<ul>
+							<li>Prisma: designed and built a real-time fraud-detection risk engine microservice for card acquiring (Kotlin, Spring WebFlux, MongoDB, hexagonal architecture).</li>
+							<li>Falabella Fpay: built backend services for the digital wallet's rollout in Chile, Peru and Colombia (card top-up, QR payments, provider integrations).</li>
+							<li>Led the design of a data migration covering ~2M users: batched processing, normalization, idempotent re-runs and segregation of unmatched records.</li>
+							<li>Speaker at redbee Conf on database versioning with Liquibase.</li>
+						</ul>
+					</li>
+					<li>
+						<p class="when">10/2017 – 08/2020 · Santa Fe</p>
+						<h3>Teaching Assistant <span>UTN FRSF, IT Technical Degree</span></h3>
+					</li>
+				</ol>
+			</div>
+		</section>
+
+		<section id="projects" class="section alt">
+			<div class="wrap">
+				<h2>Projects</h2>
+				<p class="sub">Open work I'm building and learning from.</p>
+				<div class="grid cards two">
+					<article class="card project">
+						<p class="tag">In progress</p>
+						<h3>engineering-journey</h3>
+						<p>My public learning lab: a Spring Boot service built step by step, live-coding practice in Java, and notes on security and cloud-native fundamentals. Every step is written so I can explain it without AI.</p>
+						<ul class="chips"><li>Java</li><li>Spring Boot</li><li>Docker</li><li>Algorithms</li></ul>
+						<a class="link" href="https://github.com/IndianaLozano/engineering-journey" rel="noopener">View on GitHub →</a>
+					</article>
+					<article class="card project">
+						<p class="tag">Live</p>
+						<h3>This portfolio</h3>
+						<p>A fast, accessible, responsive static site with no framework and no build step, deployed on GitHub Pages. Supports light and dark mode.</p>
+						<ul class="chips"><li>HTML</li><li>CSS</li><li>Vanilla JS</li><li>GitHub Pages</li></ul>
+						<a class="link" href="https://github.com/IndianaLozano/PortfolioWebIndianaLozano" rel="noopener">View source →</a>
+					</article>
+				</div>
+				<p class="note">Most of my professional work (payments, fraud detection, IAM) lives in private repositories, so I'm happy to walk through it and its design decisions in a conversation.</p>
+			</div>
+		</section>
+
+		<section id="learning" class="section">
+			<div class="wrap narrow">
+				<h2>Learning roadmap</h2>
+				<p class="sub">Where I'm heading, step by step.</p>
+				<ol class="road">
+					<li><strong>Live coding in Java</strong><span>HashMaps, two pointers, sliding window, daily practice.</span></li>
+					<li><strong>Spring Boot service</strong><span>REST, validation, persistence, tests, Docker.</span></li>
+					<li><strong>Kubernetes</strong><span>Deployments, services, config and secrets, RBAC.</span></li>
+					<li><strong>TLS, PKI &amp; mTLS</strong><span>Certificates, trust chains, rotation.</span></li>
+					<li><strong>Workload identity</strong><span>Moving from static secrets to short-lived, verifiable identity.</span></li>
+				</ol>
+			</div>
+		</section>
+
+		<section id="credentials" class="section alt">
+			<div class="wrap">
+				<h2>Education &amp; certifications</h2>
+				<div class="grid cards three">
+					<article class="card"><h3>Information Systems Engineering</h3><p>Universidad Tecnológica Nacional, FRSF. Studies since 2015, in progress.</p></article>
+					<article class="card"><h3>AWS learning</h3><p>Generative AI, IAM and CLI courses.</p></article>
+					<article class="card"><h3>Cisco CCNA 1</h3><p>Introduction to Networks, awarded by scholarship in 2019.</p></article>
+					<article class="card"><h3>Scrum Fundamentals</h3><p>Certified in 2021.</p></article>
+					<article class="card"><h3>Speaker</h3><p>redbee Conf: database versioning with Liquibase.</p></article>
+					<article class="card"><h3>Languages</h3><p>Spanish (native), English (advanced, C1).</p></article>
+				</div>
+			</div>
+		</section>
+
+		<section id="contact" class="section contact">
+			<div class="wrap narrow center">
+				<h2>Let's work together</h2>
+				<p>I'm open to remote backend, product and platform roles, and especially customer-facing engineering in security. The best way to reach me is LinkedIn or email.</p>
+				<div class="cta center">
+					<a class="btn" href="mailto:indilozano19@gmail.com">indilozano19@gmail.com</a>
+					<a class="btn btn-ghost" href="https://www.linkedin.com/in/indianalozano/" rel="noopener">LinkedIn</a>
+					<a class="btn btn-ghost" href="https://github.com/IndianaLozano" rel="noopener">GitHub</a>
+				</div>
+				<p class="small">Based in Santa Fe, Argentina (UTC−3) · Remote</p>
+			</div>
+		</section>
+	</main>
 
 	<footer class="footer">
-		<p class="copyright">Made with <img class="img-heart" alt="heart" src="./assets/img/heart.png"> by Indiana
-			Lozano.</p>
+		<p>© <span id="year">2026</span> Indiana Lozano · Built with HTML &amp; CSS</p>
 	</footer>
 
-	<script src="js/wow.min.js"></script>
-
-	<script>
-		new WOW().init();
-	</script>
-
-	<!-- link js para que los componentes de bootstrap que tengan js funcionen -->
-	<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/js/bootstrap.bundle.min.js"
-		integrity="sha384-ka7Sk0Gln4gmtz2MlQnikT1wXgYsOg+OMhuP+IlRH9sENBO0LRn5q+8nbTov4+1p"
-		crossorigin="anonymous"></script>
+	<script src="js/main.js"></script>
 </body>
-
 </html>

@@ -1,13 +1,14 @@
-# ¡Welcome to my Portfolio Web! 
+# Indiana Lozano | Portfolio
 
-It's made with HTML, SCSS, and Bootstrap. ¡Enjoy it!
+Static, responsive portfolio built with plain HTML, CSS and a little vanilla JavaScript. No build step: edit and push.
 
-### Acerca de mí: 
-Mi nombre es Indiana Lozano y soy de Santa Fe, Argentina. Tengo 25 años y estudio Ingeniería en Sistemas de Información. Hace 1 año y medio que estoy como Full Stack en redbee Studios, desarrollando funcionalidades para Fpay, la billetera virtual de Falabella en Chile. Todo lo visto en el curso de Desarrollo Web en Coderhouse es conocido para mí, pero nunca antes había tenido que armar un proyecto aplicando estos contenidos y anhelaba poder hacerlo para internalizarlos mejor y, además, para validar mis conocimientos. 
-Me hubiese gustado poder dedicarle más horas porque considero que este Portfolio podría quedar mucho mejor y más atractivo, pero con el trabajo y la facultad se me complicó un poco el seguimiento del mismo y creo que es algo que continuaré con el tiempo. También deseo continuar cursando con Coderhouse porque ¡me encantó la experiencia!
+Live: https://indianalozano.github.io/PortfolioWebIndianaLozano/
 
-https://github.com/IndianaLozano/PortfolioWebIndianaLozano
+## Structure
+- `index.html`: single page (hero, about, expertise, experience, projects, learning, credentials, contact)
+- `css/main.css`: styles (light and dark mode, responsive)
+- `js/main.js`: mobile menu and reveal-on-scroll
+- `pages/*.html`: redirects from the old multi-page URLs to the matching section
 
-https://portfoliowebindianalozano.000webhostapp.com/index.html#
-
-https://indianalozano.github.io/PortfolioWebIndianaLozano
+## Run locally
+`python3 -m http.server 8000` and open http://localhost:8000
